@@ -1,5 +1,7 @@
 # sapa-wildlife
 
+> **Archived.** To explore wildlife around any set of routes, use [inaturalist-wildlife](https://github.com/evgeniyarbatov/inaturalist-wildlife).
+
 A small tool that pulls **iNaturalist observations along your actual race line** for the
 **Vietnam Mountain Marathon 100-miler** (161 km, 8,800 m, around Sa Pa / Hoàng Liên National
 Park), so you know what you might spot, and when.
